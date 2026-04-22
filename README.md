@@ -1,8 +1,8 @@
- # Julian Andres Ceballos Eraso / Estudiante Ingeniería de Sistemas 💻
+ # Julian Andres Ceballos Eraso / System engineering 💻
 ![Alt](https://www.mejorconweb.com/images/programacion-web-barcelona.jpg)
 
 # 💫 About Me:
- Hi my name is Julian Andres Ceballos Eraso 😁<br>- I have 19 years old 🧑<br>- I’m currently studing on Universidad Mariana 🔭
+ Hi my name is Julian Andres Ceballos Eraso 😁<br>- I have 20 years old 🧑<br>- I’m currently studing on Universidad Mariana 🔭
 
 
 # 💻 Tech Stack:
